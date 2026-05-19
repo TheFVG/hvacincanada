@@ -58,7 +58,7 @@ export const SERVICES: Record<ServiceSlug, ServiceContent> = {
     name: "AC Repair",
     navLabel: "AC Repair",
     shortDescription: "Fast troubleshooting and AC repair for weak cooling, warm airflow, leaks, and frequent system shutdowns.",
-    emergencyLine: "+1 866-907-4822",
+    emergencyLine: "1-888-702-2090",
     heroPrimary: "Emergency AC Repair",
     heroSecondary: "Restore stable cooling performance with clear diagnostics and practical next steps.",
     processSteps: [
@@ -78,7 +78,7 @@ export const SERVICES: Record<ServiceSlug, ServiceContent> = {
     name: "Furnace Repair",
     navLabel: "Furnace",
     shortDescription: "Reliable furnace repair for ignition issues, short cycling, airflow loss, and uneven home heating.",
-    emergencyLine: "+1 866-907-4822",
+    emergencyLine: "1-888-702-2090",
     heroPrimary: "Emergency Furnace Repair",
     heroSecondary: "Get heat restored safely with fast diagnostics and code-aware repair workflows.",
     processSteps: [
@@ -98,7 +98,7 @@ export const SERVICES: Record<ServiceSlug, ServiceContent> = {
     name: "Heat Pump Repair",
     navLabel: "Heat Pump",
     shortDescription: "Heat pump repair for poor heating or cooling, icing, defrost faults, and compressor performance issues.",
-    emergencyLine: "+1 866-907-4822",
+    emergencyLine: "1-888-702-2090",
     heroPrimary: "Heat Pump Repair Service",
     heroSecondary: "Stabilize year-round comfort with focused diagnostics and tested repairs.",
     processSteps: [
@@ -118,7 +118,7 @@ export const SERVICES: Record<ServiceSlug, ServiceContent> = {
     name: "Mini-Split Repair",
     navLabel: "Mini-Split",
     shortDescription: "Mini-split repair for indoor head errors, drain issues, weak output, and communication faults.",
-    emergencyLine: "+1 866-907-4822",
+    emergencyLine: "1-888-702-2090",
     heroPrimary: "Mini-Split Repair",
     heroSecondary: "Bring ductless systems back to efficient and consistent operation.",
     processSteps: [
@@ -139,7 +139,7 @@ export const SERVICES: Record<ServiceSlug, ServiceContent> = {
     navLabel: "Oil Furnace",
     shortDescription:
       "Oil furnace repair and replacement for burner faults, delayed ignition, soot concerns, and aging heating systems.",
-    emergencyLine: "+1 866-907-4822",
+    emergencyLine: "1-888-702-2090",
     heroPrimary: "Oil Furnace Repair and Replacement",
     heroSecondary:
       "Get fast diagnostics and clear repair-versus-replacement guidance for safe, reliable winter heating.",
@@ -165,7 +165,7 @@ export const SERVICES: Record<ServiceSlug, ServiceContent> = {
     name: "Boiler Repair",
     navLabel: "Boiler",
     shortDescription: "Boiler repair for pressure drops, circulation faults, pilot issues, and uneven hydronic heating.",
-    emergencyLine: "+1 866-907-4822",
+    emergencyLine: "1-888-702-2090",
     heroPrimary: "Boiler Repair Support",
     heroSecondary: "Protect comfort and system safety with fast boiler fault isolation and repair.",
     processSteps: [
@@ -185,7 +185,7 @@ export const SERVICES: Record<ServiceSlug, ServiceContent> = {
     name: "Ductwork Repair",
     navLabel: "Duct Repair",
     shortDescription: "Ductwork repair for air leaks, poor airflow balance, noise, and comfort gaps between rooms.",
-    emergencyLine: "+1 866-907-4822",
+    emergencyLine: "1-888-702-2090",
     heroPrimary: "Ductwork Repair",
     heroSecondary: "Improve airflow consistency and system efficiency by correcting duct defects.",
     processSteps: [
@@ -205,7 +205,7 @@ export const SERVICES: Record<ServiceSlug, ServiceContent> = {
     name: "Thermostat Repair",
     navLabel: "Thermostat",
     shortDescription: "Thermostat repair for sensor inaccuracies, control glitches, wiring faults, and schedule failures.",
-    emergencyLine: "+1 866-907-4822",
+    emergencyLine: "1-888-702-2090",
     heroPrimary: "Thermostat Repair",
     heroSecondary: "Get reliable control back for both heating and cooling operation.",
     processSteps: [
@@ -225,7 +225,7 @@ export const SERVICES: Record<ServiceSlug, ServiceContent> = {
     name: "Compressor Repair",
     navLabel: "Compressor",
     shortDescription: "Compressor repair for hard starts, overheating, tripping breakers, and reduced system capacity.",
-    emergencyLine: "+1 866-907-4822",
+    emergencyLine: "1-888-702-2090",
     heroPrimary: "Compressor Repair",
     heroSecondary: "Address core cooling or heat pump compression issues before major failure.",
     processSteps: [
@@ -245,7 +245,7 @@ export const SERVICES: Record<ServiceSlug, ServiceContent> = {
     name: "Blower Motor Repair",
     navLabel: "Blower",
     shortDescription: "Blower motor repair for weak airflow, noise, intermittent operation, and startup failure.",
-    emergencyLine: "+1 866-907-4822",
+    emergencyLine: "1-888-702-2090",
     heroPrimary: "Blower Motor Repair",
     heroSecondary: "Restore steady airflow and comfort distribution across the property.",
     processSteps: [
@@ -265,7 +265,7 @@ export const SERVICES: Record<ServiceSlug, ServiceContent> = {
     name: "Capacitor Replacement",
     navLabel: "Capacitor",
     shortDescription: "Capacitor replacement for hard starts, humming outdoor units, and intermittent cooling failures.",
-    emergencyLine: "+1 866-907-4822",
+    emergencyLine: "1-888-702-2090",
     heroPrimary: "HVAC Capacitor Replacement",
     heroSecondary: "Replace failing start or run capacitors with properly rated components.",
     processSteps: [
@@ -285,7 +285,7 @@ export const SERVICES: Record<ServiceSlug, ServiceContent> = {
     name: "AC Unit Replacement",
     navLabel: "AC Replace",
     shortDescription: "AC unit replacement planning and installation for aging systems with frequent or costly breakdowns.",
-    emergencyLine: "+1 866-907-4822",
+    emergencyLine: "1-888-702-2090",
     heroPrimary: "AC Unit Replacement",
     heroSecondary: "Upgrade to a reliable cooling setup with right-sized system recommendations.",
     processSteps: [
@@ -305,7 +305,7 @@ export const SERVICES: Record<ServiceSlug, ServiceContent> = {
     name: "Furnace Replacement",
     navLabel: "Furnace Replace",
     shortDescription: "Furnace replacement for older or unsafe systems with declining performance and higher heating costs.",
-    emergencyLine: "+1 866-907-4822",
+    emergencyLine: "1-888-702-2090",
     heroPrimary: "Furnace Replacement",
     heroSecondary: "Plan a confident heating upgrade with installation and commissioning support.",
     processSteps: [
@@ -325,7 +325,7 @@ export const SERVICES: Record<ServiceSlug, ServiceContent> = {
     name: "Heat Pump Replacement",
     navLabel: "HP Replace",
     shortDescription: "Heat pump replacement for end-of-life systems and recurring faults affecting seasonal comfort.",
-    emergencyLine: "+1 866-907-4822",
+    emergencyLine: "1-888-702-2090",
     heroPrimary: "Heat Pump Replacement",
     heroSecondary: "Move to a newer heat pump system with better efficiency and dependability.",
     processSteps: [
@@ -345,7 +345,7 @@ export const SERVICES: Record<ServiceSlug, ServiceContent> = {
     name: "Boiler Replacement",
     navLabel: "Boiler Replace",
     shortDescription: "Boiler replacement for aging hydronic systems with reliability, safety, or efficiency concerns.",
-    emergencyLine: "+1 866-907-4822",
+    emergencyLine: "1-888-702-2090",
     heroPrimary: "Boiler Replacement",
     heroSecondary: "Upgrade hydronic heating with modern boiler options and proper startup tuning.",
     processSteps: [
@@ -365,7 +365,7 @@ export const SERVICES: Record<ServiceSlug, ServiceContent> = {
     name: "Ductwork Replacement",
     navLabel: "Duct Replace",
     shortDescription: "Ductwork replacement for damaged or poorly sized duct systems that limit comfort and efficiency.",
-    emergencyLine: "+1 866-907-4822",
+    emergencyLine: "1-888-702-2090",
     heroPrimary: "Ductwork Replacement",
     heroSecondary: "Rebuild distribution performance with properly designed and sealed duct paths.",
     processSteps: [
@@ -385,7 +385,7 @@ export const SERVICES: Record<ServiceSlug, ServiceContent> = {
     name: "Air Handler Replacement",
     navLabel: "Air Handler",
     shortDescription: "Air handler replacement for persistent blower, coil, or control issues in central HVAC systems.",
-    emergencyLine: "+1 866-907-4822",
+    emergencyLine: "1-888-702-2090",
     heroPrimary: "Air Handler Replacement",
     heroSecondary: "Improve comfort delivery with a reliable air handler matched to your system.",
     processSteps: [
